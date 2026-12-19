@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог — корм, игрушки и товары для питомцев в учебном зоомагазине «Лапа».">
+  <meta name="robots" content="index, follow">
+  <title>Каталог — Лапа</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <header><div class="wrap bar"><a class="logo" href="index.html"><span aria-hidden="true">🐾</span> Лапа</a><nav aria-label="Разделы"><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html" aria-current="page">Каталог</a></li><li><a href="delivery.html">Доставка</a></li><li><a href="contacts.html">Контакты</a></li><li><a href="cart.html">Корзина <span id="count"></span></a></li></ul></nav></div></header>
+  <main class="wrap" id="content"><h1>Каталог</h1><label for="category">Питомец</label> <select id="category"><option value="">Все товары</option><option>Собаки</option><option>Кошки</option><option>Птицы</option><option>Грызуны</option></select><div class="grid products"><article class="tile" data-category="Собаки"><div class="picture" aria-hidden="true"><img src="assets/1f415.png" alt="" width="72" height="72"></div><small>Собаки</small><h2>Корм для собак</h2><p><strong>890 ₽</strong></p><button data-add="0">В корзину</button></article><article class="tile" data-category="Кошки"><div class="picture" aria-hidden="true"><img src="assets/1f408.png" alt="" width="72" height="72"></div><small>Кошки</small><h2>Корм для кошек</h2><p><strong>740 ₽</strong></p><button data-add="1">В корзину</button></article><article class="tile" data-category="Кошки"><div class="picture" aria-hidden="true"><img src="assets/1f9f6.png" alt="" width="72" height="72"></div><small>Кошки</small><h2>Мячик с колокольчиком</h2><p><strong>290 ₽</strong></p><button data-add="2">В корзину</button></article><article class="tile" data-category="Собаки"><div class="picture" aria-hidden="true"><img src="assets/1f9b4.png" alt="" width="72" height="72"></div><small>Собаки</small><h2>Игрушка-косточка</h2><p><strong>390 ₽</strong></p><button data-add="3">В корзину</button></article><article class="tile" data-category="Птицы"><div class="picture" aria-hidden="true"><img src="assets/1f426.png" alt="" width="72" height="72"></div><small>Птицы</small><h2>Зерновая смесь</h2><p><strong>320 ₽</strong></p><button data-add="4">В корзину</button></article><article class="tile" data-category="Грызуны"><div class="picture" aria-hidden="true"><img src="assets/1f439.png" alt="" width="72" height="72"></div><small>Грызуны</small><h2>Домик для хомяка</h2><p><strong>650 ₽</strong></p><button data-add="5">В корзину</button></article></div><p class="notice" id="notice" role="status"></p></main>
+  <footer><div class="wrap">«Лапа» · Учебный проект Бондаренко Ксении Константиновны</div></footer>
+</body>
+</html>

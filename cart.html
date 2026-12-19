@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Корзина — корм, игрушки и товары для питомцев в учебном зоомагазине «Лапа».">
+  <meta name="robots" content="index, follow">
+  <title>Корзина — Лапа</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <header><div class="wrap bar"><a class="logo" href="index.html"><span aria-hidden="true">🐾</span> Лапа</a><nav aria-label="Разделы"><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="delivery.html">Доставка</a></li><li><a href="contacts.html">Контакты</a></li><li><a href="cart.html" aria-current="page">Корзина <span id="count"></span></a></li></ul></nav></div></header>
+  <main class="wrap" id="content"><h1>Корзина</h1><section id="items" aria-label="Товары в корзине"></section><section id="checkout" hidden><h2>Оформление заказа</h2><form id="order"><label for="name">Имя</label><input id="name" name="name" autocomplete="name" required minlength="2" maxlength="60" placeholder="Например, Анна"><label for="email">Электронная почта</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="anna@example.com"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9]{10,15}" placeholder="+79991234567" aria-describedby="hint"><small id="hint">От 10 до 15 цифр, можно начать с +.</small><button type="submit">Оформить учебный заказ</button></form></section><output id="result" aria-live="polite"></output></main>
+  <footer><div class="wrap">«Лапа» · Учебный проект Бондаренко Ксении Константиновны</div></footer>
+</body>
+</html>
